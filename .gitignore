@@ -1,0 +1,99 @@
+# ================================
+# FACE EMOTION RECOGNITION
+# ================================
+
+# 📁 DATASET & MODELS (NE PAS METTRE SUR GITHUB)
+dataset/
+models/
+*.h5
+*.hdf5
+*.pkl
+*.model
+*.weights
+
+# 🐍 PYTHON
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 🏠 ENVIRONNEMENTS VIRTUELS
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 🔧 IDE & EDITORS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 📊 DONNÉES & LOGS
+*.npy
+*.npz
+*.csv
+*.json
+*.db
+*.sqlite3
+*.log
+logs/
+
+# 🖼️ IMAGES & MÉDIA (si vous en avez)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.avi
+*.mp4
+
+# 🗂️ FICHIERS SYSTÈME
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 📦 PACKAGING
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# ⚠️ FICHIERS SENSIBLES
+*.key
+*.pem
+*.cert
+*.cfg
+*.conf
+config.py
+secrets.py
+.env
+.env.local
+.env.*.local
